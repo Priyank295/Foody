@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee9849c"
+  },
+  "username": "admin",
+  "email": "admin@foody.com",
+  "password": "$2b$10$0axj6umuQNhmuGICt/1hieHxbmx3JljoSuugZ1zQo8uA09VvbQ9Xm",
+  "role": "admin",
+  "address": "",
+  "phone": "",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.708Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:36:23.708Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee9849f"
+  },
+  "username": "testuser",
+  "email": "user@test.com",
+  "password": "$2b$10$7FGFi327BVDyxLJAHE5ZZOsxkw3/9EZd7R/y8G4UfJKzJsuYU.jey",
+  "role": "user",
+  "address": "123 Test Street, Test City",
+  "phone": "+1234567890",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.767Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:36:23.767Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b42a0924df56700864b53d"
+  },
+  "username": "Zinal",
+  "email": "zinal@gmail.com",
+  "password": "$2b$10$neGGwXaz.y637MqfrrC1g.aAabB8bS.VMMZVfstcZuT1TXe/iGXXi",
+  "role": "user",
+  "address": "",
+  "phone": "",
+  "createdAt": {
+    "$date": "2025-08-31T10:55:05.279Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:55:05.279Z"
+  },
+  "__v": 0
+}]

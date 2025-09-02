@@ -1,0 +1,178 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a7"
+  },
+  "name": "Margherita Pizza",
+  "description": "Classic pizza with tomato sauce, mozzarella, and fresh basil",
+  "price": 12.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/54047975fc51fe38f0b695ce6b2bf2e0",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 15,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella",
+    "Fresh basil",
+    "Olive oil"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:45:19.965Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a8"
+  },
+  "name": "Pepperoni Pizza",
+  "description": "Traditional pepperoni pizza with cheese",
+  "price": 15.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/a5b6aa4ef00d9aec36295816fd8d5d00",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "isVegetarian": false,
+  "isAvailable": true,
+  "preparationTime": 18,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella",
+    "Pepperoni"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:46:14.660Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ab"
+  },
+  "name": "Classic Cheeseburger",
+  "description": "Beef patty with cheese, lettuce, tomato, and onion",
+  "price": 11.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2024/6/21/2cf63c01-fef1-49b6-af70-d028bc79be7b_bfe88b73-33a9-489c-97f3-fb24631de1fc.png",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 12,
+  "ingredients": [
+    "Beef patty",
+    "Cheese",
+    "Lettuce",
+    "Tomato",
+    "Onion",
+    "Bun"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:59.960Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ac"
+  },
+  "name": "Chicken Burger",
+  "description": "Grilled chicken breast with mayo and vegetables",
+  "price": 10.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2025/4/23/1aa5e200-a6b4-4931-bbc4-29f044f99067_d779b76a-bb31-4c1d-ba4f-06ca028cda3f.jpeg",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": false,
+  "isAvailable": true,
+  "preparationTime": 14,
+  "ingredients": [
+    "Chicken breast",
+    "Mayo",
+    "Lettuce",
+    "Tomato",
+    "Bun"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:22.360Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984ad"
+  },
+  "name": "French Fries",
+  "description": "Crispy golden french fries",
+  "price": 4.99,
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_600/FOOD_CATALOG/IMAGES/CMS/2025/2/24/b1d29c9b-7ba3-4ecb-a3e2-4455fdefe575_c5932d7e-260d-4bf0-b7d7-b50b88567b5f.jpg",
+  "category": "snack",
+  "restaurant": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 8,
+  "ingredients": [
+    "Potatoes",
+    "Salt"
+  ],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.828Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:50:54.856Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b4352c54d94521ef14bc23"
+  },
+  "name": "Veg Hakka Noodles",
+  "description": "Stir-fried noodles tossed with fresh vegetables, soy sauce, and Asian spices. A perfect Indo-Chinese delicacy served hot.",
+  "price": 180,
+  "image": "https://b.zmtcdn.com/data/dish_photos/3be/4f8e245b0bf31e030729cd3d13f203be.jpeg",
+  "category": "main-course",
+  "restaurant": {
+    "$oid": "68b4342254d94521ef14bc1a"
+  },
+  "isVegetarian": true,
+  "isAvailable": true,
+  "preparationTime": 20,
+  "ingredients": [
+    "Noodles",
+    "Capsicum",
+    "Carrot",
+    "Cabbage",
+    "Onion",
+    "Soy Sauce",
+    "Garlic",
+    "Spring Onion"
+  ],
+  "createdAt": {
+    "$date": "2025-08-31T11:42:36.766Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T11:42:36.766Z"
+  },
+  "__v": 0
+}]

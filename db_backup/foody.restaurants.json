@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a1"
+  },
+  "name": "Pizza Palace",
+  "description": "Authentic Italian pizzas made with fresh ingredients",
+  "address": "123 Main Street, Downtown",
+  "phone": "+1234567890",
+  "email": "info@pizzapalace.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/9/611f45a5-52b7-4ad0-84d7-f605643f46ea_10892.JPG",
+  "cuisine": "Italian",
+  "rating": 4.5,
+  "isActive": true,
+  "openTime": "10:00",
+  "closeTime": "22:00",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.821Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:38:58.763Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b425a775f8d0f05ee984a3"
+  },
+  "name": "Burger Hub",
+  "description": "Gourmet burgers and crispy fries",
+  "address": "456 Food Avenue, Central District",
+  "phone": "+1234567891",
+  "email": "contact@burgerhub.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/RX_THUMBNAIL/IMAGES/VENDOR/2025/6/18/213f6e83-e923-4c30-bd12-ebf12aa61ad3_81814.jpg",
+  "cuisine": "American",
+  "rating": 4.2,
+  "isActive": true,
+  "openTime": "11:00",
+  "closeTime": "23:00",
+  "createdAt": {
+    "$date": "2025-08-31T10:36:23.822Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T10:40:48.414Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b4342254d94521ef14bc1a"
+  },
+  "name": "Dragon Wok",
+  "description": "Authentic Chinese cuisine serving dim sums, noodles, fried rice, soups, and chef’s specials. Known for quick service and great taste.",
+  "address": "Shop No. 12, Food Street, MG Road, Pune, Maharashtra - 411001",
+  "phone": "9876543210",
+  "email": "dragonwok@gmail.com",
+  "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/tegusbmzkdvan5ynzp2s",
+  "cuisine": "Chinese",
+  "rating": 0,
+  "isActive": true,
+  "openTime": "11:00",
+  "closeTime": "11:00",
+  "createdAt": {
+    "$date": "2025-08-31T11:38:10.888Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T11:38:10.888Z"
+  },
+  "__v": 0
+}]
